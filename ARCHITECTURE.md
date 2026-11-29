@@ -59,6 +59,10 @@ Provided by CharmCore: the `Debug.DebugMode` setting (off by default) places the
 - **`BlockFallDamage` as a 0/1 `AddSetting`:** CharmCore offers only numeric settings; 0.5 and above counts as on.
 - **No cooldown:** wear per landing is cost enough.
 
+## Held description
+
+`ToastCharm.Description` returns `Domain/ButterSideUpText.Describe`; CharmCore shows it while the valuable is held. Needs a CharmCore build that has `Charm.Description`.
+
 ## Runtime hygiene
 
 - **References and level state:** fixed. `FallTracker` (inside `ButterSideUp`) remembers a fall in progress. `ToastCharm` now overrides `OnLevelEnded` and calls `ButterSideUp.Reset()`, so a fall that was being saved cannot carry into the next level. It still resets whenever the charm is inactive. `FallTracker` holds only numbers, no game objects.

@@ -1,4 +1,5 @@
 using CharmCore.Api;
+using CharmToast.Domain;
 
 namespace CharmToast
 {
@@ -25,6 +26,8 @@ namespace CharmToast
 				1f,
 				"1 = a saved fall also deals no fall damage. 0 = you do not tumble but still take the game's usual fall damage for the length of the fall.");
 		}
+
+		public override string? Description => ButterSideUpText.Describe(BlockFallDamage);
 
 		/// <summary>Fall length, in metres, from which a saved landing costs wear.</summary>
 		internal CharmSetting MinFallDistance { get; }

@@ -10,6 +10,8 @@ Butter Side Up: falls no longer throw you into a tumble.
 2. Jump from somewhere high. Where a long fall would normally knock you into a tumble, you simply land on your feet and keep walking.
 3. Take the valuable out of the pocket and the power stops.
 
+Not sure what it does? Hold the Toast and a short description appears at the bottom of the screen.
+
 ## Features
 
 - **Butter Side Up:** while the Toast is in your pocket, falling from a great height no longer throws you into a tumble. By default you also take no fall damage.
